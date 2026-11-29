@@ -1,0 +1,38 @@
+task_id,category,original_prompt,expected_output_or_reference
+C01,Coding,Write a Python function to check if a number is prime.,
+C02,Coding,How do I reverse a linked list?,
+C03,Coding,Write SQL to find the second highest salary from an employees table.,SELECT MAX(salary) FROM employees WHERE salary < (SELECT MAX(salary) FROM employees);
+C04,Coding,Fix this code: for i in range(10) print(i),"for i in range(10):
+    print(i)"
+C05,Coding,Explain the difference between a list and a tuple in Python with code.,
+C06,Coding,Write a JavaScript function that removes duplicates from an array.,
+E01,Education,Explain photosynthesis.,"Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to produce glucose and oxygen, using chlorophyll in chloroplasts."
+E02,Education,What is machine learning?,
+E03,Education,Teach me Newton's three laws of motion.,1) An object stays at rest or in uniform motion unless acted on by a net force. 2) F = ma. 3) Every action has an equal and opposite reaction.
+E04,Education,Explain how the internet works.,
+E05,Education,Explain supply and demand.,
+E06,Education,What is DNA?,
+R01,Reasoning,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,The ball costs $0.05 (5 cents) and the bat costs $1.05.
+R02,Reasoning,"If all roses are flowers and some flowers fade quickly, can we conclude that some roses fade quickly?","No. The premises do not guarantee that any of the flowers that fade quickly are roses, so the conclusion does not follow."
+R03,Reasoning,A train travels 120 km in 1.5 hours. What is its average speed?,80 km/h
+R04,Reasoning,There are 5 people in a room and each shakes hands with every other person once. How many handshakes happen?,10 handshakes (5 choose 2 = 10).
+R05,Reasoning,"If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",5 minutes.
+R06,Reasoning,Solve: 3x + 7 = 22,x = 5
+S01,Summarization,"Summarize: Remote work has grown rapidly since 2020. Companies report lower office costs and access to a wider talent pool, while employees value flexibility and saved commuting time. However, some managers worry about collaboration, onboarding of new staff and maintaining company culture. Many firms are now adopting hybrid models that combine remote and in-office days.","Remote work grew after 2020, cutting costs and widening hiring, and employees value flexibility, but concerns about collaboration, onboarding and culture are leading many firms to hybrid models."
+S02,Summarization,"Summarize: Electric vehicles produce no tailpipe emissions and are cheaper to run per kilometre than petrol cars. Their main barriers are higher purchase prices, limited charging infrastructure in some regions and concerns about battery range. Governments are offering subsidies and investing in charging networks to speed up adoption.","EVs have no tailpipe emissions and low running costs, but high prices, limited charging and range worries slow adoption; governments respond with subsidies and charging investment."
+S03,Summarization,"Summarize this: The city library will extend its opening hours from next month, staying open until 9 pm on weekdays. The change follows a survey in which 70% of members asked for evening access. The library will also add a quiet study zone and free Wi-Fi upgrades.","From next month the library opens until 9 pm on weekdays after 70% of surveyed members requested evening access, and it will add a quiet study zone and better free Wi-Fi."
+S04,Summarization,"Give me the key points: Regular exercise improves heart health, helps control weight, strengthens bones and muscles, and reduces the risk of type 2 diabetes. It also improves mood and sleep quality. Health agencies recommend at least 150 minutes of moderate activity per week for adults.","Exercise benefits the heart, weight, bones, muscles, diabetes risk, mood and sleep; adults should get at least 150 minutes of moderate activity weekly."
+S05,Summarization,"TL;DR: The project team missed the March deadline because the payment API integration took longer than expected and two developers were on leave. The new release date is April 15. To prevent further delays, the team will add a code freeze one week before release and hold daily stand-ups.",The March deadline slipped due to a slow payment API integration and staff leave; release moved to April 15 with a code freeze and daily stand-ups to avoid more delays.
+S06,Summarization,"Summarize: Coral reefs cover less than 1% of the ocean floor but support about 25% of marine species. Rising sea temperatures cause coral bleaching, and pollution and overfishing add further stress. Conservation efforts include marine protected areas, reducing runoff and coral restoration projects.","Coral reefs (under 1% of the seabed, ~25% of marine species) are threatened by warming-induced bleaching, pollution and overfishing; protected areas, runoff reduction and restoration aim to help."
+W01,Creative Writing,Write a story about a robot.,
+W02,Creative Writing,Write a poem about the monsoon.,
+W03,Creative Writing,Write a short story with a twist ending set in a library.,
+W04,Creative Writing,Describe a futuristic city.,
+W05,Creative Writing,Write a dialogue between the sun and the moon.,
+W06,Creative Writing,Write a children's bedtime story about a brave little turtle.,
+Q01,Question Answering,What is the capital of Australia?,Canberra
+Q02,Question Answering,Who wrote the play Romeo and Juliet?,William Shakespeare
+Q03,Question Answering,What is the chemical symbol for gold?,Au
+Q04,Question Answering,How many bones are in the adult human body?,206
+Q05,Question Answering,What is the speed of light in a vacuum?,"Approximately 299,792 kilometres per second (about 3 × 10^8 m/s)."
+Q06,Question Answering,Which planet is known as the Red Planet and why?,"Mars, because iron oxide (rust) on its surface gives it a reddish appearance."
